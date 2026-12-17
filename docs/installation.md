@@ -2,22 +2,31 @@
 
 [English home](../README.md) · [中文首页](../README_zh-CN.md) · [Quick start / 快速上手](quickstart.md)
 
-## Windows x64 Community 1.4 / Windows x64 社区版 1.4
+## Windows x64
 
-- Release / 发行版：`community-v1.4-windows` (App 1.2.0).
-- [Installer / 安装程序](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.4-windows/YB_Mol-win-64-community_v1.4.exe) · [Release notes / 发布说明](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.4-windows).
-- Size / 文件大小：846,610,175 bytes (about 807 MiB).
-- SHA-256：`8a8140d587ef46493152dc1a2cbbdebf3f2dd26bf57c8193c3c03bf8b759476e`.
+### Community / 社区版 1.5.2
 
-The release includes a SHA256SUMS file for the Windows installer.
+[Download / 下载](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.5.2-windows/YB_Mol-1.5.2-win-64-UNSIGNED-8c7255a9ee33.exe) · [Release notes / 发布说明](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.5.2-windows) · 912,772,555 bytes
 
-发布页附有 Windows 安装包的 SHA256SUMS 校验文件。
+SHA-256 `15a754ced9b7c8b0e929c87d909cc4aaedd8d8ea8591593444b169075bab9dc3`
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\YB_Mol-win-64-community_v1.4.exe'
+Get-FileHash -Algorithm SHA256 '.\YB_Mol-1.5.2-win-64-UNSIGNED-8c7255a9ee33.exe'
 ```
 
-Compare the returned hash with the value above. / 核对输出摘要与上面一致。
+### Professional / 专业版 1.0.3
+
+[Download / 下载](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.3-windows/YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe) · [Release notes / 发布说明](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.3-windows) · 913,473,898 bytes
+
+SHA-256 `7a7bea3fe8436fec4c521e0f648d1ae843b73166472dc153d87f53a262e8e921`
+
+```powershell
+Get-FileHash -Algorithm SHA256 '.\YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe'
+```
+
+Run the matching command in your download folder. If the hash differs, do not run the installer.
+
+在下载目录运行对应版本的 PowerShell 命令。若摘要不一致，请勿运行安装包。
 
 ## Install and activate / 安装与激活
 

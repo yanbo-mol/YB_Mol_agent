@@ -6,9 +6,16 @@
 
 YB_MOL Studio is a desktop workspace for molecular and materials design. You and YB_Agent work on the same editable molecular objects: inspect a structure in 3D, make a precise change by hand or in natural language, compare candidates, and continue with scientific tools.
 
-**[Download Windows Community 1.4](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.4-windows/YB_Mol-win-64-community_v1.4.exe) · [Skill Library](skills/) · [Get started](docs/quickstart.md) · [Explore examples](examples/README.md) · [Report an issue](https://github.com/yanbo-mol/YB_Mol_agent/issues/new/choose)**
+## Windows x64 downloads
 
-[Windows x64 release notes](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.4-windows) · [ChemRxiv preprint](https://doi.org/10.26434/chemrxiv.15010106/v1) · [Website](https://ccbiomol.com/)
+| Edition | Choose this if you want to… | Installer | Release notes |
+| --- | --- | --- | --- |
+| **Community 1.5.2** | Use your own model API for molecular editing and design | [Download .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.5.2-windows/YB_Mol-1.5.2-win-64-UNSIGNED-8c7255a9ee33.exe) | [Notes & SHA-256](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.5.2-windows) |
+| **Professional 1.0.3** | Use Professional account services or edit a sent message and regenerate the reply | [Download .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.3-windows/YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe) | [Notes & SHA-256](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.3-windows) |
+
+The editions have independent version numbers and update separately. If Community cannot switch editions in place, download Professional above.
+
+[Skill Library](skills/) · [Get started](docs/quickstart.md) · [Explore examples](examples/README.md) · [Report an issue](https://github.com/yanbo-mol/YB_Mol_agent/issues/new/choose) · [ChemRxiv preprint](https://doi.org/10.26434/chemrxiv.15010106/v1) · [Website](https://ccbiomol.com/)
 
 [![Real workspace: keeping the original molecule and inspecting a fluorinated candidate](assets/screenshots/molecular-editing.png)](assets/demos/molecular-editing.mp4)
 
@@ -34,15 +41,11 @@ The molecular-object core is `yb_mol`; YB_Agent operates through the platform's 
 
 These are structural modeling examples. They do not establish improved activity, stability or catalytic performance. Historical recordings and the newer crystal files are dated individually; they are not a fresh acceptance test of the downloadable installer.
 
-## Install and try
+## Installation and first steps
 
-The current public release is **Windows x64 Community 1.4** (App version 1.2.0).
-
-1. [Download the installer](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.4-windows/YB_Mol-win-64-community_v1.4.exe) from the [release page](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.4-windows). The source-code ZIP is not an installer.
-2. Install and launch the app. If an activation screen appears, follow the [installation and activation guide](docs/installation.md).
-3. Open a structure and inspect it manually. To use YB_Agent, configure a provider in **Settings → Agent Models**, then try the [first editing task](docs/quickstart.md).
-
-The installer is unsigned. Device authorization and third-party model/computing fees are separate from downloading the installer. See [installation](docs/installation.md) and [model setup](docs/model-configuration.md) for details.
+1. Download the selected `.exe`. Both installers are unsigned, so Windows may show “Unknown publisher”. [Verify the SHA-256 checksum](docs/installation.md) before running the installer.
+2. Create a project, import a molecule and inspect the original structure in 3D.
+3. To use your own model API, [configure YB_Agent](docs/model-configuration.md) in **Settings**, then follow the [quick start](docs/quickstart.md) to create and compare candidates.
 
 Open **Skill Library** in the app to browse and install individual Skills. The [repository catalog](skills/) includes 733 protected packages across 17 domains.
 

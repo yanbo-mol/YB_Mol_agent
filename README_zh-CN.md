@@ -6,9 +6,16 @@
 
 YB_MOL Studio 是面向分子与材料设计的桌面工作平台。用户与 YB_Agent 围绕同一份可编辑分子对象协作：在三维界面中查看结构，通过手动操作或自然语言精确修改，比较候选方案，并连接科学工具继续研究。
 
-**[下载 Windows 社区版 1.4](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.4-windows/YB_Mol-win-64-community_v1.4.exe) · [Skills 库](skills/) · [快速上手](docs/quickstart.md) · [查看案例](examples/README.md) · [反馈问题](https://github.com/yanbo-mol/YB_Mol_agent/issues/new/choose)**
+## Windows x64 下载
 
-[Windows x64 发布说明](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.4-windows) · [ChemRxiv 预印本](https://doi.org/10.26434/chemrxiv.15010106/v1) · [官网](https://ccbiomol.com/)
+| 版本 | 适用场景 | 安装包 | 发布说明 |
+| --- | --- | --- | --- |
+| **社区版 1.5.2** | 使用自己的模型 API，开展分子编辑与设计 | [下载 .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.5.2-windows/YB_Mol-1.5.2-win-64-UNSIGNED-8c7255a9ee33.exe) | [详情与校验](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.5.2-windows) |
+| **专业版 1.0.3** | 使用专业版账户服务，或编辑已发送的消息并重新生成回复 | [下载 .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.3-windows/YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe) | [详情与校验](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.3-windows) |
+
+社区版和专业版分别更新，版本号独立。若社区版提示不支持直接切换，请从上表单独下载专业版。
+
+[Skills 库](skills/) · [快速上手](docs/quickstart.md) · [查看案例](examples/README.md) · [反馈问题](https://github.com/yanbo-mol/YB_Mol_agent/issues/new/choose) · [ChemRxiv 预印本](https://doi.org/10.26434/chemrxiv.15010106/v1) · [官网](https://ccbiomol.com/)
 
 [![真实工作界面：保留苯甲醚原件，并检查氟代候选结构](assets/screenshots/molecular-editing.png)](assets/demos/molecular-editing.mp4)
 
@@ -36,13 +43,9 @@ YB_MOL Studio 是面向分子与材料设计的桌面工作平台。用户与 YB
 
 ## 安装与首次使用
 
-当前公开发行版为 **Windows x64 社区版 1.4**（App 内部版本 1.2.0）。
-
-1. 从[发布页](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.4-windows)[下载安装程序](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.4-windows/YB_Mol-win-64-community_v1.4.exe)。`Source code` 压缩包不是安装程序。
-2. 安装并启动；如出现激活界面，按[安装与激活说明](docs/installation.md)操作。
-3. 导入结构，先尝试手动查看；使用 YB_Agent 时，在 **Settings → Agent Models** 配置模型服务，再完成[第一个编辑任务](docs/quickstart.md)。
-
-安装包尚未签名。下载安装包、设备授权，以及第三方模型和计算服务费用是不同事项，详见[安装说明](docs/installation.md)与[模型配置](docs/model-configuration.md)。
+1. 下载所选版本的 `.exe`。两个安装包均未签名，Windows 可能提示“未知发布者”。请先按[安装说明](docs/installation.md)核对 SHA-256，再运行安装程序。
+2. 新建项目，导入分子结构，在三维视图中检查原始结构。
+3. 如需使用自己的模型 API，在 **Settings** 中[配置 YB_Agent](docs/model-configuration.md)，然后按[快速上手](docs/quickstart.md)创建并比较候选结构。
 
 在 App 中打开 **Skill Library** 即可按领域浏览并选择安装。[仓库 Skills 目录](skills/) 收录 17 个领域的 733 个独立加密包。
 

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use YB_MOL Studio in your research, please cite the following preprint."
+message: "The software version refers to Community. If you use YB_MOL Studio in your research, please cite the following preprint."
 title: "YB_MOL Studio"
 type: software
 authors:
@@ -15,8 +15,8 @@ authors:
     given-names: Haijiao
   - family-names: Wang
     given-names: Miaomiao
-version: "1.4"
-date-released: 2026-11-09
+version: "1.5.2"
+date-released: 2026-12-02
 url: "https://ccbiomol.com/"
 repository-artifact: "https://github.com/yanbo-mol/YB_Mol_agent"
 preferred-citation:
