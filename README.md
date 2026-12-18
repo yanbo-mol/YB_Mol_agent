@@ -11,7 +11,7 @@ YB_MOL Studio is a desktop workspace for molecular and materials design. You and
 | Edition | Choose this if you want to… | Installer | Release notes |
 | --- | --- | --- | --- |
 | **Community 1.5.2** | Use your own model API for molecular editing and design | [Download .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.5.2-windows/YB_Mol-1.5.2-win-64-UNSIGNED-8c7255a9ee33.exe) | [Notes & SHA-256](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.5.2-windows) |
-| **Professional 1.0.3** | Use Professional account services or edit a sent message and regenerate the reply | [Download .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.3-windows/YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe) | [Notes & SHA-256](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.3-windows) |
+| **Professional 1.0.4** | Use Professional account services or edit a sent message and regenerate the reply | [Download .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.4-windows/YB_Mol-1.0.4-win-64-UNSIGNED-0f4bc5e82109.exe) | [Notes & SHA-256](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.4-windows) |
 
 The editions have independent version numbers and update separately. If Community cannot switch editions in place, download Professional above.
 

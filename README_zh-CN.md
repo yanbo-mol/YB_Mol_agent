@@ -11,7 +11,7 @@ YB_MOL Studio 是面向分子与材料设计的桌面工作平台。用户与 YB
 | 版本 | 适用场景 | 安装包 | 发布说明 |
 | --- | --- | --- | --- |
 | **社区版 1.5.2** | 使用自己的模型 API，开展分子编辑与设计 | [下载 .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/community-v1.5.2-windows/YB_Mol-1.5.2-win-64-UNSIGNED-8c7255a9ee33.exe) | [详情与校验](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/community-v1.5.2-windows) |
-| **专业版 1.0.3** | 使用专业版账户服务，或编辑已发送的消息并重新生成回复 | [下载 .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.3-windows/YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe) | [详情与校验](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.3-windows) |
+| **专业版 1.0.4** | 使用专业版账户服务，或编辑已发送的消息并重新生成回复 | [下载 .exe](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.4-windows/YB_Mol-1.0.4-win-64-UNSIGNED-0f4bc5e82109.exe) | [详情与校验](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.4-windows) |
 
 社区版和专业版分别更新，版本号独立。若社区版提示不支持直接切换，请从上表单独下载专业版。
 

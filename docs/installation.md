@@ -14,14 +14,18 @@ SHA-256 `15a754ced9b7c8b0e929c87d909cc4aaedd8d8ea8591593444b169075bab9dc3`
 Get-FileHash -Algorithm SHA256 '.\YB_Mol-1.5.2-win-64-UNSIGNED-8c7255a9ee33.exe'
 ```
 
-### Professional / 专业版 1.0.3
+### Professional / 专业版 1.0.4
 
-[Download / 下载](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.3-windows/YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe) · [Release notes / 发布说明](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.3-windows) · 913,473,898 bytes
+Eligible accounts can claim one 30-day trial. Registration alone does not start it. Existing trials retain their expiry dates. Older clients may still display three months.
 
-SHA-256 `7a7bea3fe8436fec4c521e0f648d1ae843b73166472dc153d87f53a262e8e921`
+符合条件的账号可领取一次 30 天试用，注册时不会自动开始。已领取的试用保留原到期时间。旧客户端可能仍显示 3 个月，请先升级。
+
+[Download / 下载](https://github.com/yanbo-mol/YB_Mol_agent/releases/download/professional-v1.0.4-windows/YB_Mol-1.0.4-win-64-UNSIGNED-0f4bc5e82109.exe) · [Release notes / 发布说明](https://github.com/yanbo-mol/YB_Mol_agent/releases/tag/professional-v1.0.4-windows) · 913,506,132 bytes
+
+SHA-256 `7cdb2cbee7bae61ab8aed059ad4c7fc0e40fe93e4edb085740571154e2cd6808`
 
 ```powershell
-Get-FileHash -Algorithm SHA256 '.\YB_Mol-1.0.3-win-64-UNSIGNED-bf7dfc02e3c6.exe'
+Get-FileHash -Algorithm SHA256 '.\YB_Mol-1.0.4-win-64-UNSIGNED-0f4bc5e82109.exe'
 ```
 
 Run the matching command in your download folder. If the hash differs, do not run the installer.
